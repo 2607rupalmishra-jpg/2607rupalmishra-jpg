@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Rupal! 👋
 
-<!--
-**2607rupalmishra-jpg/2607rupalmishra-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Currently learning C++ and Data Structures & Algorithms.
 
-Here are some ideas to get you started:
+🌱 Building my programming fundamentals .
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aims at:
+
+- Master C++ and DSA.
+- Improve problem-solving skills.
+- Practise competitive programming.
+- Build meaningful software projects.
+- Explore open-source contributions.
+
+Languages and Tools
+
+- C++
+- Git
+- GitHub
+- VS Code
